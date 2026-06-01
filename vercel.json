@@ -1,0 +1,17 @@
+{
+  "builds": [
+    {
+      "src": "api/index.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "api/index.py"
+    }
+  ],
+  "env": {
+    "BOT_TOKEN": "8883554369:AAHfdyvBucEDtjIj3LBlst0PHgKOcPWGKuU"
+  }
+}
